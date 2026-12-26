@@ -7,7 +7,7 @@ name = "first-django-admin"
 version = "1.0.0"
 description = "A step-by-step guide to creating a simple web application that empowers you to enlist reporters in data entry and refinement."
 readme = "README.md"
-requires-python = "==3.13.*"
+requires-python = ">=3.12"
 license = "GPL-3.0-or-later"
 dependencies = [
     "Django",
@@ -30,8 +30,24 @@ dependencies = [
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
 ]
 
 [tool.setuptools]
 packages = []
+
+[dependency-groups]
+dev = [
+    "pre-commit",
+    "ruff",
+]
+
+[tool.ruff]
+target-version = "py313"
+extend-exclude = ["project/academy/migrations"]
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "UP", "W"]
+# Keep the example project matching the code shown in the lessons.
+ignore = ["E501", "UP015"]
