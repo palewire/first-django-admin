@@ -2,3 +2,8 @@
 *.pyc
 *.DS_Store
 docs/_build/
+
+# Python build artifacts
+*.egg-info/
+sdist/
+dist/

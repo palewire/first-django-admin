@@ -53,8 +53,8 @@ Open it up and paste in the skeleton common to all management commands.
 ```python
 from django.core.management.base import BaseCommand
 
-class Command(BaseCommand):
 
+class Command(BaseCommand):
     def handle(self, *args, **options):
         print("Loading CSV")
 ```
