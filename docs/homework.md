@@ -7,7 +7,7 @@ With that in mind, let's alter our model so we have a place for a reporter's nam
 First, let's add a character field and some choices for the reporter's name. Open your `models.py` file and add them.
 
 ```{code-block} python
-:emphasize-lines: 33-43
+:emphasize-lines: 33-42
 
 from django.db import models
 

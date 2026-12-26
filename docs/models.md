@@ -12,7 +12,7 @@ python manage.py startapp academy
 
 There should now be a new `academy` folder in your project. If you look inside you will see that Django created a series of files common to every app.
 
-```txt
+```text
 academy/
     __init__.py
     admin.py
@@ -88,7 +88,7 @@ Now let's add a few more fields that we will ask the reporters to figure out and
 First gender.
 
 ```{code-block} python
-:emphasize-lines: 7-18
+:emphasize-lines: 7-17
 
 from django.db import models
 
@@ -141,7 +141,7 @@ class Invite(models.Model):
 Race.
 
 ```{code-block} python
-:emphasize-lines: 19-32
+:emphasize-lines: 19-31
 
 from django.db import models
 
