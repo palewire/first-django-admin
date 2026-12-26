@@ -16,8 +16,8 @@ Open it up and paste in the barebones of a management command.
 ```python
 from django.core.management.base import BaseCommand
 
-class Command(BaseCommand):
 
+class Command(BaseCommand):
     def handle(self, *args, **options):
         print("Dumping CSV")
 ```
@@ -42,7 +42,7 @@ class Command(BaseCommand):
 
 Save the file and run the command. You should see all the data printed out in lists.
 
-```python
+```bash
 python manage.py dumpacademycsv
 ```
 
@@ -72,7 +72,7 @@ class Command(BaseCommand):
 
 Run our new command once more.
 
-```python
+```bash
 python manage.py dumpacademycsv
 ```
 

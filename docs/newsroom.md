@@ -47,8 +47,8 @@ Copy and paste that into your clipboard. Open up the `settings.py` file and add 
 
 ```python
 ALLOWED_HOSTS = [
-    'localhost',
-    '192.168.1.79',
+    "localhost",
+    "192.168.1.79",
 ]
 ```
 

@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.abspath(".."))
 sys.path.insert(0, str(THIS_DIR.parent))
 
 extensions = [
+    "palewire",
     "myst_parser",
 ]
 templates_path = ["_templates"]
@@ -28,9 +29,7 @@ html_sidebars = {
         "navigation.html",
     ]
 }
-html_theme_options = {
-    "canonical_url": f"https://palewi.re/docs/first-django-admin/",
-}
+html_baseurl = "https://palewi.re/docs/first-django-admin/"
 html_static_path = ["_static"]
 
 pygments_style = "sphinx"

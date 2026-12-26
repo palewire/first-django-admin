@@ -4,15 +4,22 @@ from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-
     dependencies = [
-        ('academy', '0001_initial'),
+        ("academy", "0001_initial"),
     ]
 
     operations = [
         migrations.AddField(
-            model_name='invite',
-            name='reporter',
-            field=models.CharField(blank=True, choices=[('lois-lane', 'Lois Lane'), ('clark-kent', 'Clark Kent'), ('jimmy-olson', 'Jimmy Olson')], max_length=255),
+            model_name="invite",
+            name="reporter",
+            field=models.CharField(
+                blank=True,
+                choices=[
+                    ("lois-lane", "Lois Lane"),
+                    ("clark-kent", "Clark Kent"),
+                    ("jimmy-olson", "Jimmy Olson"),
+                ],
+                max_length=255,
+            ),
         ),
     ]
