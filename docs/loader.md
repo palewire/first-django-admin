@@ -24,7 +24,7 @@ start notepad++ academy/management/commands/__init__.py
 
 When you're done the app's directory should look something like this.
 
-```txt
+```text
 academy/
     __init__.py
     admin.py

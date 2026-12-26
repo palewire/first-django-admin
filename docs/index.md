@@ -11,7 +11,7 @@ You will learn just enough about the [Django](https://www.djangoproject.com/) fr
 :name: mastertoc
 
 what
-prereqs
+prereq
 django
 models
 loader
